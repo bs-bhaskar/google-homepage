@@ -6,7 +6,7 @@ This project recreates the visual appearance of the Google search homepage, incl
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** YOUR_LIVE_LINK_HERE
+🔗 **Live Website:** [LIVE_LINK_HERE](https://google-homepage-self.vercel.app/)
 
 ## 📸 Screenshot
 
@@ -88,7 +88,7 @@ While building this project, I learned more about:
 
 **Bhaskar Yogi**
 
-💻 GitHub: YOUR_GITHUB_LINK
+💻 GitHub: [GITHUB_LINK](https://github.com/bs-bhaskar/google-homepage.git)
 
 ⭐ If you like this project, consider giving it a star!
 
