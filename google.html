@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <style>
+        body{
+        background: #fff;
+      }
+      .main{
+        position: absolute;
+        margin: 28px 740px;
+      }
+      .google{
+        position: relative;
+        width: 380px;
+        top: 80px;
+      }
+      .searchb{
+        width: 500px;
+        height: 45px;
+        position: absolute;
+        margin: 16px -100px;
+      }
+      #input-type{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        border-radius: 50px;
+        border: 1px solid #d5d4d4;
+        outline: none;
+        padding: 0 40px 0 45px;
+        font-size: 16px;
+      }
+      .searchicon{
+        top: 10px;
+        left: 18px;
+        height: 23px;
+        z-index: 1;
+        position: absolute;
+      }
+      .mic{
+        position: absolute;
+        width: 13px;
+        right: -65px;
+        top: 13px;
+      }
+      .sbutton{
+        position: relative;
+        top: 100px;
+        text-align: center;
+      }
+      #btn{
+        background: #ebe8e8;
+        border: none;
+        padding: 8px 20px;
+        margin: 10px;
+        color: #4e4d4d;
+        border-radius: 5px;
+        outline: none;
+      }
+      nav{
+        float: right;
+        font-family: arial;
+        font-size: 13px;
+      }
+      .avatar{
+        width: 35px;
+        border-radius: 50%;
+        margin: 10px 20px 0 0;
+      }
+      .navtext{
+        color: #444;
+        text-decoration: none;
+        top: -12px;
+        position: relative;
+        margin: 5px;
+      }
+      .apps{
+        position: relative;
+        margin: 10px;
+        top: -6px;
+        color: #555;
+        cursor: pointer;
+      }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="" class="navtext">Gmail</a>
+        <a href="" class="navtext">Images</a>
+        <span class="icons apps">apps</span>
+        <img src="avatar3.png" alt="" class="avatar">
+      </nav>
+      <div class="main">
+          <div class="">
+            <img src="googlelogoreal.png" alt="" class="google">
+          </div>
+          <div class="searchb">
+            <img src="search.png" alt="" class="icons searchicon">
+            <input type="text" value="" placeholder="Search Google or type a URL" id="input-type">
+            <img src="miclogo.png" alt="" class="mic">
+          </div>
+          <div class="sbutton">
+            <input type="button" name="" value="Google Search" id="btn">
+            <input type="button" name="" value="I'm Feeling Lucky" id="btn">
+          </div>
+      </div>
+</body>
+</html>
